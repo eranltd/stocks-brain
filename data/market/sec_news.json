@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -54,16 +54,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126035325/ef20081427_8ka.htm"
-        },
-        {
-          "date": "2026-07-31",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm"
         }
       ]
     },
@@ -287,16 +277,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000036/amzn-20260908.htm"
-        },
-        {
-          "date": "2026-07-31",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
         }
       ]
     },
@@ -632,18 +612,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000124/amgn-20260804.htm"
-        },
-        {
-          "date": "2026-07-31",
-          "form": "8-K",
-          "items": [
-            "1.05"
-          ],
-          "titles": [
-            "A cybersecurity incident"
-          ],
-          "kind": "warning",
-          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000119/amgn-20260729.htm"
         }
       ]
     },
@@ -1372,28 +1340,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_8k.htm"
-        },
-        {
-          "date": "2026-07-31",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026051289/lin-20260630.htm"
-        },
-        {
-          "date": "2026-07-31",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426007052/lin_8k.htm"
         }
       ]
     },
@@ -1711,6 +1657,16 @@
       "name": "TOWER SEMICONDUCTOR LTD",
       "filings": [
         {
+          "date": "2026-12-01",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326005440/zk2636521.htm"
+        },
+        {
           "date": "2026-11-25",
           "form": "6-K",
           "items": [],
@@ -1779,16 +1735,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326004559/zk2636140.htm"
-        },
-        {
-          "date": "2026-09-17",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326004535/zk2636128.htm"
         }
       ]
     },
@@ -1921,6 +1867,16 @@
       "cik": 1845338,
       "name": "monday.com Ltd.",
       "filings": [
+        {
+          "date": "2026-11-30",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1845338/000117891326005425/zk2636508.htm"
+        },
         {
           "date": "2026-11-09",
           "form": "6-K",
@@ -2436,18 +2392,6 @@
           ],
           "kind": "money",
           "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926105718/tm2623289d1_8k.htm"
-        },
-        {
-          "date": "2026-07-31",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926089234/tm2621612d2_8k.htm"
         }
       ]
     },
@@ -2657,20 +2601,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/2115436/000003408826000093/xom-20260630.htm"
-        },
-        {
-          "date": "2026-07-31",
-          "form": "8-K",
-          "items": [
-            "2.02",
-            "7.01"
-          ],
-          "titles": [
-            "Quarterly results",
-            "Shared an update with investors"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000006/xom-20260731.htm"
         }
       ]
     },
@@ -2736,18 +2666,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000167/cvx-20260630.htm"
-        },
-        {
-          "date": "2026-07-31",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000162/cvx-20260731.htm"
         }
       ]
     },
@@ -3643,6 +3561,18 @@
       "name": "Intuitive Machines, Inc.",
       "filings": [
         {
+          "date": "2026-11-30",
+          "form": "8-K",
+          "items": [
+            "8.01"
+          ],
+          "titles": [
+            "Other company news"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526482127/d43477d8k.htm"
+        },
+        {
           "date": "2026-11-13",
           "form": "10-Q",
           "items": [],
@@ -4240,6 +4170,18 @@
       "name": "Karman Holdings Inc.",
       "filings": [
         {
+          "date": "2026-11-30",
+          "form": "8-K",
+          "items": [
+            "5.02"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526482208/krmn-20261130.htm"
+        },
+        {
           "date": "2026-11-06",
           "form": "10-Q",
           "items": [],
@@ -4326,20 +4268,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/2040127/000204012726000018/krmn-20260806.htm"
-        },
-        {
-          "date": "2026-08-06",
-          "form": "8-K",
-          "items": [
-            "1.01",
-            "2.03"
-          ],
-          "titles": [
-            "Signed a major agreement",
-            "Took on new debt"
-          ],
-          "kind": "deal",
-          "url": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526336486/d147675d8k.htm"
         }
       ]
     },

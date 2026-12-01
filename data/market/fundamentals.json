@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-01",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -816,7 +816,7 @@
     {
       "symbol": "RIG",
       "cik": 1451505,
-      "name": "Transocean Ltd.",
+      "name": "Transocean Ltd.",
       "status": "ok",
       "basis": "ttm",
       "period_end": "2026-09-30",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -768,6 +768,18 @@
       "name": "Monster Beverage Corp",
       "filings": [
         {
+          "date": "2026-12-01",
+          "form": "8-K",
+          "items": [
+            "7.01"
+          ],
+          "titles": [
+            "Shared an update with investors"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926133389/tm2630870d1_8k.htm"
+        },
+        {
           "date": "2026-11-06",
           "form": "10-Q",
           "items": [],
@@ -1047,18 +1059,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326013001/dp252376_8k.htm"
-        },
-        {
-          "date": "2026-08-03",
-          "form": "8-K",
-          "items": [
-            "5.02"
-          ],
-          "titles": [
-            "A leadership change (an executive or board member)"
-          ],
-          "kind": "people",
-          "url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326011666/dp251069_8k.htm"
         }
       ]
     },
@@ -1287,18 +1287,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000142/fang-20260630.htm"
-        },
-        {
-          "date": "2026-08-03",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000137/fang-20260803.htm"
         }
       ]
     },
@@ -1307,6 +1295,20 @@
       "cik": 1707925,
       "name": "LINDE PLC",
       "filings": [
+        {
+          "date": "2026-12-01",
+          "form": "8-K",
+          "items": [
+            "1.01",
+            "2.03"
+          ],
+          "titles": [
+            "Signed a major agreement",
+            "Took on new debt"
+          ],
+          "kind": "deal",
+          "url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/d127082d8k.htm"
+        },
         {
           "date": "2026-11-12",
           "form": "8-K",
@@ -1744,6 +1746,16 @@
       "name": "ICL Group Ltd.",
       "filings": [
         {
+          "date": "2026-12-01",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326005448/zk2636526.htm"
+        },
+        {
           "date": "2026-11-27",
           "form": "6-K",
           "items": [],
@@ -1812,16 +1824,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326004375/zk2636061.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326003814/zk2635843.htm"
         }
       ]
     },
@@ -2591,16 +2593,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/2115436/000119312526373026/d82162d8k.htm"
-        },
-        {
-          "date": "2026-08-03",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/2115436/000003408826000093/xom-20260630.htm"
         }
       ]
     },
@@ -2872,6 +2864,26 @@
       "name": "Transocean Ltd.",
       "filings": [
         {
+          "date": "2026-12-01",
+          "form": "8-K",
+          "items": [
+            "5.02",
+            "1.01",
+            "2.01",
+            "3.02",
+            "7.01"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)",
+            "Signed a major agreement",
+            "Bought or sold a business or major assets",
+            "Sold new shares",
+            "Shared an update with investors"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/1451505/000110465926133435/tm2630816d3_8k.htm"
+        },
+        {
           "date": "2026-11-24",
           "form": "8-K",
           "items": [
@@ -2958,18 +2970,6 @@
           ],
           "kind": "deal",
           "url": "https://www.sec.gov/Archives/edgar/data/1451505/000145150526000075/rig-20261015x8k.htm"
-        },
-        {
-          "date": "2026-10-14",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1451505/000110465926115871/tm269762d11_8k.htm"
         }
       ]
     },
@@ -3011,20 +3011,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
-        },
-        {
-          "date": "2026-08-03",
-          "form": "8-K",
-          "items": [
-            "2.02",
-            "7.01"
-          ],
-          "titles": [
-            "Quarterly results",
-            "Shared an update with investors"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/pltr-20260803.htm"
         }
       ]
     },
@@ -3099,6 +3085,18 @@
       "name": "SHOPIFY INC.",
       "filings": [
         {
+          "date": "2026-12-01",
+          "form": "8-K",
+          "items": [
+            "7.01"
+          ],
+          "titles": [
+            "Shared an update with investors"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/shop-20261201.htm"
+        },
+        {
           "date": "2026-11-03",
           "form": "10-Q",
           "items": [],
@@ -3149,6 +3147,32 @@
       "cik": 1653482,
       "name": "Gitlab Inc.",
       "filings": [
+        {
+          "date": "2026-12-02",
+          "form": "10-Q",
+          "items": [],
+          "titles": [
+            "Quarterly report"
+          ],
+          "kind": "report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076558/gtlb-20261031.htm"
+        },
+        {
+          "date": "2026-12-01",
+          "form": "8-K",
+          "items": [
+            "2.02",
+            "5.02",
+            "7.01"
+          ],
+          "titles": [
+            "Quarterly results",
+            "A leadership change (an executive or board member)",
+            "Shared an update with investors"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gtlb-20261127.htm"
+        },
         {
           "date": "2026-09-02",
           "form": "10-Q",
@@ -3627,22 +3651,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260813.htm"
-        },
-        {
-          "date": "2026-08-03",
-          "form": "8-K",
-          "items": [
-            "1.01",
-            "7.01",
-            "8.01"
-          ],
-          "titles": [
-            "Signed a major agreement",
-            "Shared an update with investors",
-            "Other company news"
-          ],
-          "kind": "deal",
-          "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526330778/d323986d8k.htm"
         }
       ]
     },
@@ -4149,18 +4157,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026052292/voyg-20260630.htm"
-        },
-        {
-          "date": "2026-08-03",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026051870/voyg-20260803.htm"
         }
       ]
     },
@@ -4972,6 +4968,18 @@
       "name": "ADOBE INC.",
       "filings": [
         {
+          "date": "2026-12-01",
+          "form": "8-K/A",
+          "items": [
+            "5.02"
+          ],
+          "titles": [
+            "Correction to an earlier filing: a leadership change (an executive or board member)"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000175/adbe-20260902.htm"
+        },
+        {
           "date": "2026-09-22",
           "form": "10-Q",
           "items": [],
@@ -5337,6 +5345,28 @@
       "cik": 1441816,
       "name": "MongoDB, Inc.",
       "filings": [
+        {
+          "date": "2026-12-01",
+          "form": "10-Q",
+          "items": [],
+          "titles": [
+            "Quarterly report"
+          ],
+          "kind": "report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076464/mdb-20261031.htm"
+        },
+        {
+          "date": "2026-12-01",
+          "form": "8-K",
+          "items": [
+            "2.02"
+          ],
+          "titles": [
+            "Quarterly results"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/mdb-20261201.htm"
+        },
         {
           "date": "2026-11-17",
           "form": "8-K",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -1343,16 +1343,16 @@
       "name": "Salesforce, Inc.",
       "status": "ok",
       "basis": "ttm",
-      "period_end": "2026-07-31",
-      "filed": "2026-08-27",
+      "period_end": "2026-10-31",
+      "filed": "2026-12-03",
       "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-      "revenue_ttm": 43938000000,
-      "revenue_growth_yoy_pct": 11.2,
-      "quarter_revenue_growth_yoy_pct": 10.8,
-      "operating_margin_pct": 19.9,
-      "net_margin_pct": 22.0,
-      "free_cash_flow_ttm": 15154000000,
-      "fcf_margin_pct": 34.5,
+      "revenue_ttm": 45309000000,
+      "revenue_growth_yoy_pct": 12.4,
+      "quarter_revenue_growth_yoy_pct": 13.4,
+      "operating_margin_pct": 20.3,
+      "net_margin_pct": 21.2,
+      "free_cash_flow_ttm": 14443000000,
+      "fcf_margin_pct": 31.9,
       "missing": []
     },
     {

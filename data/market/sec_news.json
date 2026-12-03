@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -600,18 +600,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000126/amgn-20260630.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000124/amgn-20260804.htm"
         }
       ]
     },
@@ -694,18 +682,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000031/gild-20260630.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000028/gild-20260804.htm"
         }
       ]
     },
@@ -1002,6 +978,18 @@
       "cik": 723254,
       "name": "CINTAS CORP",
       "filings": [
+        {
+          "date": "2026-12-03",
+          "form": "8-K",
+          "items": [
+            "5.02"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018810/dp258121_8k.htm"
+        },
         {
           "date": "2026-10-30",
           "form": "8-K",
@@ -1458,6 +1446,16 @@
       "name": "NICE Ltd.",
       "filings": [
         {
+          "date": "2026-12-03",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1003935/000117891326005466/zk2636534.htm"
+        },
+        {
           "date": "2026-11-05",
           "form": "6-K",
           "items": [],
@@ -1851,16 +1849,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1576789/000162828026072477/wix-6xkxthirdquarter2026.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1576789/000162828026052108/wix-6xkxsecondquarter2026.htm"
         }
       ]
     },
@@ -2077,6 +2065,20 @@
       "cik": 1296445,
       "name": "ORMAT TECHNOLOGIES, INC.",
       "filings": [
+        {
+          "date": "2026-12-02",
+          "form": "8-K",
+          "items": [
+            "1.01",
+            "7.01"
+          ],
+          "titles": [
+            "Signed a major agreement",
+            "Shared an update with investors"
+          ],
+          "kind": "deal",
+          "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/ora20261202_8k.htm"
+        },
         {
           "date": "2026-11-05",
           "form": "10-Q",
@@ -2776,30 +2778,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/821189/000119312526400333/d40889d8k.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000149/eog-20260630.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "8-K",
-          "items": [
-            "2.02",
-            "7.01"
-          ],
-          "titles": [
-            "Quarterly results",
-            "Shared an update with investors"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000147/eog-20260804.htm"
         }
       ]
     },
@@ -3001,16 +2979,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
         }
       ]
     },
@@ -3340,28 +3308,6 @@
           ],
           "kind": "deal",
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/spcx-20260804.htm"
         }
       ]
     },
@@ -3752,6 +3698,18 @@
       "name": "Iridium Communications Inc.",
       "filings": [
         {
+          "date": "2026-12-03",
+          "form": "8-K",
+          "items": [
+            "7.01"
+          ],
+          "titles": [
+            "Shared an update with investors"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000055/irdm-20261203.htm"
+        },
+        {
           "date": "2026-10-20",
           "form": "10-Q",
           "items": [],
@@ -4076,18 +4034,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526337903/vsat-20260630.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526332896/d131434d8k.htm"
         }
       ]
     },
@@ -4147,16 +4093,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026057100/voyg-20260814.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026052292/voyg-20260630.htm"
         }
       ]
     },
@@ -4445,18 +4381,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm"
-        },
-        {
-          "date": "2026-08-04",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm"
         }
       ]
     },
@@ -4850,6 +4774,28 @@
       "name": "Salesforce, Inc.",
       "filings": [
         {
+          "date": "2026-12-03",
+          "form": "10-Q",
+          "items": [],
+          "titles": [
+            "Quarterly report"
+          ],
+          "kind": "report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
+        },
+        {
+          "date": "2026-12-02",
+          "form": "8-K",
+          "items": [
+            "2.02"
+          ],
+          "titles": [
+            "Quarterly results"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm"
+        },
+        {
           "date": "2026-10-20",
           "form": "8-K",
           "items": [
@@ -5022,6 +4968,32 @@
       "cik": 1640147,
       "name": "Snowflake Inc.",
       "filings": [
+        {
+          "date": "2026-12-02",
+          "form": "8-K",
+          "items": [
+            "5.02",
+            "7.01"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)",
+            "Shared an update with investors"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/snow-20261127.htm"
+        },
+        {
+          "date": "2026-12-02",
+          "form": "8-K",
+          "items": [
+            "2.02"
+          ],
+          "titles": [
+            "Quarterly results"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/snow-20261202.htm"
+        },
         {
           "date": "2026-10-02",
           "form": "8-K",

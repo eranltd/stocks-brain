@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "sample": false,
   "core": "SPY",
   "config_version": "1.0.0",
@@ -21,45 +21,14 @@
       "ticker": "PEP",
       "stance": "bearish",
       "credit_person": true,
-      "scored": true,
-      "start_date": "2025-05-16",
-      "weeks_since": 77,
-      "so_far": {
-        "weeks": 77,
-        "end_date": "2026-12-01",
-        "name_pct": 13.7,
-        "core_pct": 26.44,
-        "excess_pct": -10.08,
-        "signed_excess_pct": 10.08,
-        "right": true
-      },
-      "w13": {
-        "weeks": 13,
-        "end_date": "2025-08-20",
-        "name_pct": 15.46,
-        "core_pct": 7.71,
-        "excess_pct": 7.19,
-        "signed_excess_pct": -7.19,
-        "right": false
-      },
-      "w26": {
-        "weeks": 26,
-        "end_date": "2025-11-20",
-        "name_pct": 13.0,
-        "core_pct": 10.45,
-        "excess_pct": 2.31,
-        "signed_excess_pct": -2.31,
-        "right": false
-      },
-      "w52": {
-        "weeks": 52,
-        "end_date": "2026-06-01",
-        "name_pct": 11.51,
-        "core_pct": 29.12,
-        "excess_pct": -13.64,
-        "signed_excess_pct": 13.64,
-        "right": true
-      }
+      "scored": false,
+      "note": "no published history for this name yet",
+      "start_date": null,
+      "weeks_since": null,
+      "so_far": null,
+      "w13": null,
+      "w26": null,
+      "w52": null
     },
     {
       "id": "2025-08-14-berkshire-tmus",
@@ -74,11 +43,11 @@
       "weeks_since": 65,
       "so_far": {
         "weeks": 65,
-        "end_date": "2026-12-01",
-        "name_pct": -30.59,
-        "core_pct": 16.42,
-        "excess_pct": -40.38,
-        "signed_excess_pct": 40.38,
+        "end_date": "2026-12-03",
+        "name_pct": -31.23,
+        "core_pct": 16.44,
+        "excess_pct": -40.94,
+        "signed_excess_pct": 40.94,
         "right": true
       },
       "w13": {
@@ -122,11 +91,11 @@
       "weeks_since": 65,
       "so_far": {
         "weeks": 65,
-        "end_date": "2026-12-01",
-        "name_pct": 13.61,
-        "core_pct": 16.42,
-        "excess_pct": -2.41,
-        "signed_excess_pct": -2.41,
+        "end_date": "2026-12-03",
+        "name_pct": 12.01,
+        "core_pct": 16.44,
+        "excess_pct": -3.8,
+        "signed_excess_pct": -3.8,
         "right": false
       },
       "w13": {
@@ -170,11 +139,11 @@
       "weeks_since": 52,
       "so_far": {
         "weeks": 52,
-        "end_date": "2026-12-01",
-        "name_pct": 5.52,
-        "core_pct": 12.22,
-        "excess_pct": -5.97,
-        "signed_excess_pct": -5.97,
+        "end_date": "2026-12-03",
+        "name_pct": 2.61,
+        "core_pct": 12.24,
+        "excess_pct": -8.57,
+        "signed_excess_pct": -8.57,
         "right": false
       },
       "w13": {
@@ -215,14 +184,14 @@
       "credit_person": true,
       "scored": true,
       "start_date": "2026-02-18",
-      "weeks_since": 39,
+      "weeks_since": 40,
       "so_far": {
-        "weeks": 39,
-        "end_date": "2026-12-01",
-        "name_pct": 0.98,
-        "core_pct": 8.53,
-        "excess_pct": -6.95,
-        "signed_excess_pct": -6.95,
+        "weeks": 40,
+        "end_date": "2026-12-03",
+        "name_pct": -2.21,
+        "core_pct": 8.55,
+        "excess_pct": -9.91,
+        "signed_excess_pct": -9.91,
         "right": false
       },
       "w13": {
@@ -255,14 +224,14 @@
       "credit_person": true,
       "scored": true,
       "start_date": "2026-05-13",
-      "weeks_since": 27,
+      "weeks_since": 28,
       "so_far": {
-        "weeks": 27,
-        "end_date": "2026-12-01",
-        "name_pct": -17.69,
-        "core_pct": 0.06,
-        "excess_pct": -17.75,
-        "signed_excess_pct": -17.75,
+        "weeks": 28,
+        "end_date": "2026-12-03",
+        "name_pct": -17.16,
+        "core_pct": 0.08,
+        "excess_pct": -17.23,
+        "signed_excess_pct": -17.23,
         "right": false
       },
       "w13": {
@@ -298,11 +267,11 @@
       "weeks_since": 27,
       "so_far": {
         "weeks": 27,
-        "end_date": "2026-12-01",
-        "name_pct": -0.9,
-        "core_pct": 0.56,
-        "excess_pct": -1.45,
-        "signed_excess_pct": 1.45,
+        "end_date": "2026-12-03",
+        "name_pct": -2.3,
+        "core_pct": 0.58,
+        "excess_pct": -2.85,
+        "signed_excess_pct": 2.85,
         "right": true
       },
       "w13": {
@@ -338,11 +307,11 @@
       "weeks_since": 27,
       "so_far": {
         "weeks": 27,
-        "end_date": "2026-12-01",
-        "name_pct": 12.94,
-        "core_pct": 0.56,
-        "excess_pct": 12.31,
-        "signed_excess_pct": 12.31,
+        "end_date": "2026-12-03",
+        "name_pct": 10.95,
+        "core_pct": 0.58,
+        "excess_pct": 10.32,
+        "signed_excess_pct": 10.32,
         "right": true
       },
       "w13": {
@@ -374,12 +343,12 @@
         "Fundsmith LLP"
       ],
       "n": 1,
-      "scored": 1,
-      "matured_26w": 1,
-      "right_26w_pct": 0.0,
-      "median_signed_excess_26w": -2.31,
-      "right_so_far_pct": 100.0,
-      "median_signed_excess_so_far": 10.08,
+      "scored": 0,
+      "matured_26w": 0,
+      "right_26w_pct": null,
+      "median_signed_excess_26w": null,
+      "right_so_far_pct": null,
+      "median_signed_excess_so_far": null,
       "enough": false
     },
     {
@@ -394,7 +363,7 @@
       "right_26w_pct": 33.3,
       "median_signed_excess_26w": -16.7,
       "right_so_far_pct": 33.3,
-      "median_signed_excess_so_far": -2.41,
+      "median_signed_excess_so_far": -3.8,
       "enough": false
     },
     {
@@ -409,7 +378,7 @@
       "right_26w_pct": 0.0,
       "median_signed_excess_26w": -17.07,
       "right_so_far_pct": 0.0,
-      "median_signed_excess_so_far": -17.75,
+      "median_signed_excess_so_far": -17.23,
       "enough": false
     }
   ],
@@ -425,7 +394,7 @@
       "right_26w_pct": 0.0,
       "median_signed_excess_26w": -17.07,
       "right_so_far_pct": 0.0,
-      "median_signed_excess_so_far": -17.75,
+      "median_signed_excess_so_far": -17.23,
       "enough": false
     },
     {
@@ -437,7 +406,7 @@
       "right_26w_pct": 100.0,
       "median_signed_excess_26w": 18.33,
       "right_so_far_pct": 66.7,
-      "median_signed_excess_so_far": 1.45,
+      "median_signed_excess_so_far": 2.85,
       "enough": false
     },
     {
@@ -446,12 +415,12 @@
         "terry-smith"
       ],
       "n": 1,
-      "scored": 1,
-      "matured_26w": 1,
-      "right_26w_pct": 0.0,
-      "median_signed_excess_26w": -2.31,
-      "right_so_far_pct": 100.0,
-      "median_signed_excess_so_far": 10.08,
+      "scored": 0,
+      "matured_26w": 0,
+      "right_26w_pct": null,
+      "median_signed_excess_26w": null,
+      "right_so_far_pct": null,
+      "median_signed_excess_so_far": null,
       "enough": false
     },
     {
@@ -465,7 +434,7 @@
       "right_26w_pct": 33.3,
       "median_signed_excess_26w": -16.7,
       "right_so_far_pct": 33.3,
-      "median_signed_excess_so_far": -2.41,
+      "median_signed_excess_so_far": -3.8,
       "enough": false
     }
   ]

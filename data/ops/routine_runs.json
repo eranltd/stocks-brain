@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "updated_at": "2026-12-03",
-  "change_note": "Run 47063775720: success.",
+  "change_note": "Run 47215565648: partial.",
   "items": [
     {
       "run_id": "37211858847",
@@ -14185,6 +14185,113 @@
         }
       ],
       "url": "https://github.com/eranltd/stocks-brain/actions/runs/47063775720"
+    },
+    {
+      "run_id": "47215565648",
+      "workflow": "daily",
+      "trigger": "schedule",
+      "started_at": "2026-12-03T22:16:22Z",
+      "finished_at": "2026-12-03T22:19:24Z",
+      "status": "partial",
+      "steps": [
+        {
+          "routine": "big_drops",
+          "outcome": "success"
+        },
+        {
+          "routine": "buy_window",
+          "outcome": "failure"
+        },
+        {
+          "routine": "calibration",
+          "outcome": "skipped"
+        },
+        {
+          "routine": "derive_market",
+          "outcome": "success"
+        },
+        {
+          "routine": "fetch_markets",
+          "outcome": "skipped"
+        },
+        {
+          "routine": "fetch_prices",
+          "outcome": "success"
+        },
+        {
+          "routine": "fetch_sectors",
+          "outcome": "skipped"
+        },
+        {
+          "routine": "fetch_themes",
+          "outcome": "skipped"
+        },
+        {
+          "routine": "flows",
+          "outcome": "success"
+        },
+        {
+          "routine": "lint",
+          "outcome": "success"
+        },
+        {
+          "routine": "market_lists",
+          "outcome": "skipped"
+        },
+        {
+          "routine": "paper_portfolio",
+          "outcome": "success"
+        },
+        {
+          "routine": "portfolio_rule",
+          "outcome": "success"
+        },
+        {
+          "routine": "price_crosscheck",
+          "outcome": "success"
+        },
+        {
+          "routine": "regime_monitor",
+          "outcome": "success"
+        },
+        {
+          "routine": "rule_backtests",
+          "outcome": "failure"
+        },
+        {
+          "routine": "rule_ledger",
+          "outcome": "failure"
+        },
+        {
+          "routine": "score_people",
+          "outcome": "success"
+        },
+        {
+          "routine": "score_picks",
+          "outcome": "success"
+        },
+        {
+          "routine": "sector_list",
+          "outcome": "skipped"
+        },
+        {
+          "routine": "sec_fundamentals",
+          "outcome": "success"
+        },
+        {
+          "routine": "sec_news",
+          "outcome": "success"
+        },
+        {
+          "routine": "technical_checklist",
+          "outcome": "success"
+        },
+        {
+          "routine": "theme_lists",
+          "outcome": "skipped"
+        }
+      ],
+      "url": "https://github.com/eranltd/stocks-brain/actions/runs/47215565648"
     }
   ]
 }

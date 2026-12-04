@@ -9,11 +9,11 @@
 60
 ],
 "cooldown_days":20,
-"from":"2016-12-01",
-"names":20,
-"events_total":86,
-"summary":{"5":{"n":86,"avg_excess_pct":-0.05,"median_excess_pct":-0.46,"beat_pct":46.5,"worst_pct":-17.81,"best_pct":16.86},"20":{"n":84,"avg_excess_pct":1.15,"median_excess_pct":0.64,"beat_pct":53.6,"worst_pct":-31.92,"best_pct":36.32},"60":{"n":81,"avg_excess_pct":3.28,"median_excess_pct":0.76,"beat_pct":51.9,"worst_pct":-45.03,"best_pct":78.02}},
-"base":{"5":{"n":49700,"avg_excess_pct":0.05,"median_excess_pct":-0.01,"beat_pct":49.8,"worst_pct":-49.38,"best_pct":51.89},"20":{"n":49400,"avg_excess_pct":0.2,"median_excess_pct":0.0,"beat_pct":50.0,"worst_pct":-54.78,"best_pct":82.24},"60":{"n":48600,"avg_excess_pct":0.44,"median_excess_pct":0.08,"beat_pct":50.3,"worst_pct":-66.04,"best_pct":170.94}},
+"from":"2016-12-02",
+"names":21,
+"events_total":87,
+"summary":{"5":{"n":87,"avg_excess_pct":-0.14,"median_excess_pct":-0.78,"beat_pct":46.0,"worst_pct":-17.81,"best_pct":16.86},"20":{"n":85,"avg_excess_pct":1.1,"median_excess_pct":0.53,"beat_pct":52.9,"worst_pct":-31.92,"best_pct":36.32},"60":{"n":82,"avg_excess_pct":2.98,"median_excess_pct":0.52,"beat_pct":51.2,"worst_pct":-45.03,"best_pct":78.02}},
+"base":{"5":{"n":52188,"avg_excess_pct":0.04,"median_excess_pct":-0.03,"beat_pct":49.5,"worst_pct":-49.38,"best_pct":51.89},"20":{"n":51873,"avg_excess_pct":0.14,"median_excess_pct":-0.05,"beat_pct":49.7,"worst_pct":-54.78,"best_pct":82.24},"60":{"n":51033,"avg_excess_pct":0.26,"median_excess_pct":-0.1,"beat_pct":49.7,"worst_pct":-66.04,"best_pct":170.94}},
 "events":[
 {"symbol":"NVDA","date":"2026-11-05","drop_pct":-9.26,"excess":{"5":-16.37,"20":null,"60":null},"so_far_excess_pct":-21.64,"days_since":19},
 {"symbol":"AVGO","date":"2026-11-05","drop_pct":-10.43,"excess":{"5":14.53,"20":null,"60":null},"so_far_excess_pct":14.71,"days_since":19},
@@ -73,7 +73,7 @@
 {"symbol":"META","date":"2020-06-26","drop_pct":-8.32,"excess":{"5":3.49,"20":-1.46,"60":3.93},"so_far_excess_pct":-0.02,"days_since":1617},
 {"symbol":"FANG","date":"2020-06-09","drop_pct":-9.86,"excess":{"5":-6.16,"20":-31.92,"60":-45.03},"so_far_excess_pct":183.12,"days_since":1630},
 {"symbol":"XEL","date":"2020-03-16","drop_pct":-12.69,"excess":{"5":-17.81,"20":-16.2,"60":-28.53},"so_far_excess_pct":-228.31,"days_since":1689},
-{"symbol":"NVDA","date":"2020-03-12","drop_pct":-12.24,"excess":{"5":-3.32,"20":6.26,"60":23.54},"so_far_excess_pct":2156.43,"days_since":1691},
-{"symbol":"MSFT","date":"2020-03-12","drop_pct":-9.48,"excess":{"5":-2.27,"20":-1.58,"60":-6.94},"so_far_excess_pct":-52.36,"days_since":1691}
+{"symbol":"PEP","date":"2020-03-12","drop_pct":-11.11,"excess":{"5":-7.2,"20":-3.08,"60":-21.62},"so_far_excess_pct":-229.38,"days_since":1691},
+{"symbol":"NVDA","date":"2020-03-12","drop_pct":-12.24,"excess":{"5":-3.32,"20":6.26,"60":23.54},"so_far_excess_pct":2156.43,"days_since":1691}
 ]
 }

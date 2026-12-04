@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -590,16 +590,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000144/amgn-20261026.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000126/amgn-20260630.htm"
         }
       ]
     },
@@ -982,6 +972,18 @@
           "date": "2026-12-03",
           "form": "8-K",
           "items": [
+            "8.01"
+          ],
+          "titles": [
+            "Other company news"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/dp258150_8k.htm"
+        },
+        {
+          "date": "2026-12-03",
+          "form": "8-K",
+          "items": [
             "5.02"
           ],
           "titles": [
@@ -1265,16 +1267,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/1539838/000110465926112325/tm2626600d1_8k.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000142/fang-20260630.htm"
         }
       ]
     },
@@ -1514,16 +1506,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1003935/000117891326003887/zk2635874.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1003935/000117891326003846/zk2635855.htm"
         }
       ]
     },
@@ -2110,18 +2092,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1296445/000129644526000014/ora-20260630.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1296445/000143774926025961/ora20260805_8k.htm"
         }
       ]
     },
@@ -2302,16 +2272,6 @@
           ],
           "kind": "deal",
           "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526354029/d142696d8k.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm"
         }
       ]
     },
@@ -3085,28 +3045,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000067/shop-20261103.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000047/shop-20260630.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000046/shop-20260805.htm"
         }
       ]
     },
@@ -3219,28 +3157,6 @@
           ],
           "kind": "other",
           "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526443728/d180541d8k.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026053368/xyz-20260630.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526335117/d91486d8k.htm"
         }
       ]
     },
@@ -3833,18 +3749,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000124/rdw-20260630.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000121/rdw-20260805.htm"
         }
       ]
     },
@@ -4263,18 +4167,6 @@
           ],
           "kind": "other",
           "url": "https://www.sec.gov/Archives/edgar/data/1816017/000119312526338263/spir-20260527.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1816017/000119312526335313/spir-20260731.htm"
         }
       ]
     },
@@ -4371,16 +4263,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm"
         }
       ]
     },
@@ -4577,18 +4459,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/smci-20260811.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000020/smci-20260805.htm"
         }
       ]
     },
@@ -4852,18 +4722,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-20260826.htm"
-        },
-        {
-          "date": "2026-08-05",
-          "form": "8-K",
-          "items": [
-            "5.02"
-          ],
-          "titles": [
-            "A leadership change (an executive or board member)"
-          ],
-          "kind": "people",
-          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000160/crm-20260805.htm"
         }
       ]
     },

@@ -21,14 +21,45 @@
       "ticker": "PEP",
       "stance": "bearish",
       "credit_person": true,
-      "scored": false,
-      "note": "no published history for this name yet",
-      "start_date": null,
-      "weeks_since": null,
-      "so_far": null,
-      "w13": null,
-      "w26": null,
-      "w52": null
+      "scored": true,
+      "start_date": "2025-05-16",
+      "weeks_since": 77,
+      "so_far": {
+        "weeks": 77,
+        "end_date": "2026-12-03",
+        "name_pct": 12.27,
+        "core_pct": 26.46,
+        "excess_pct": -11.22,
+        "signed_excess_pct": 11.22,
+        "right": true
+      },
+      "w13": {
+        "weeks": 13,
+        "end_date": "2025-08-20",
+        "name_pct": 15.46,
+        "core_pct": 7.71,
+        "excess_pct": 7.19,
+        "signed_excess_pct": -7.19,
+        "right": false
+      },
+      "w26": {
+        "weeks": 26,
+        "end_date": "2025-11-20",
+        "name_pct": 13.0,
+        "core_pct": 10.45,
+        "excess_pct": 2.31,
+        "signed_excess_pct": -2.31,
+        "right": false
+      },
+      "w52": {
+        "weeks": 52,
+        "end_date": "2026-06-01",
+        "name_pct": 11.51,
+        "core_pct": 29.12,
+        "excess_pct": -13.64,
+        "signed_excess_pct": 13.64,
+        "right": true
+      }
     },
     {
       "id": "2025-08-14-berkshire-tmus",
@@ -343,12 +374,12 @@
         "Fundsmith LLP"
       ],
       "n": 1,
-      "scored": 0,
-      "matured_26w": 0,
-      "right_26w_pct": null,
-      "median_signed_excess_26w": null,
-      "right_so_far_pct": null,
-      "median_signed_excess_so_far": null,
+      "scored": 1,
+      "matured_26w": 1,
+      "right_26w_pct": 0.0,
+      "median_signed_excess_26w": -2.31,
+      "right_so_far_pct": 100.0,
+      "median_signed_excess_so_far": 11.22,
       "enough": false
     },
     {
@@ -415,12 +446,12 @@
         "terry-smith"
       ],
       "n": 1,
-      "scored": 0,
-      "matured_26w": 0,
-      "right_26w_pct": null,
-      "median_signed_excess_26w": null,
-      "right_so_far_pct": null,
-      "median_signed_excess_so_far": null,
+      "scored": 1,
+      "matured_26w": 1,
+      "right_26w_pct": 0.0,
+      "median_signed_excess_26w": -2.31,
+      "right_so_far_pct": 100.0,
+      "median_signed_excess_so_far": 11.22,
       "enough": false
     },
     {

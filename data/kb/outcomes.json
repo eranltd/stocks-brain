@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
-  "updated_at": "2026-12-03",
-  "change_note": "Scored 10 pick(s).",
+  "updated_at": "2026-12-05",
+  "change_note": "Scored 5 pick(s).",
   "sample": false,
   "items": [
     {
@@ -1491,6 +1491,86 @@
       "excess_pct": -12.932,
       "verdict": "miss",
       "methodology_version": "0.17.2"
+    },
+    {
+      "pick_id": "2026-11-05:AAPL",
+      "run_date": "2026-11-05",
+      "ticker": "AAPL",
+      "stance": "neutral",
+      "conviction": "low",
+      "ref_date": "2026-11-05",
+      "horizon_days": 20,
+      "scored_date": "2026-12-04",
+      "benchmark_symbol": "QQQ",
+      "return_pct": 0.57,
+      "benchmark_return_pct": 1.137,
+      "excess_pct": -0.567,
+      "verdict": "hit",
+      "methodology_version": "0.18.0"
+    },
+    {
+      "pick_id": "2026-11-05:AMGN",
+      "run_date": "2026-11-05",
+      "ticker": "AMGN",
+      "stance": "neutral",
+      "conviction": "low",
+      "ref_date": "2026-11-05",
+      "horizon_days": 20,
+      "scored_date": "2026-12-04",
+      "benchmark_symbol": "QQQ",
+      "return_pct": 6.057,
+      "benchmark_return_pct": 1.137,
+      "excess_pct": 4.919,
+      "verdict": "miss",
+      "methodology_version": "0.18.0"
+    },
+    {
+      "pick_id": "2026-11-05:GILD",
+      "run_date": "2026-11-05",
+      "ticker": "GILD",
+      "stance": "neutral",
+      "conviction": "low",
+      "ref_date": "2026-11-05",
+      "horizon_days": 20,
+      "scored_date": "2026-12-04",
+      "benchmark_symbol": "QQQ",
+      "return_pct": 4.386,
+      "benchmark_return_pct": 1.137,
+      "excess_pct": 3.249,
+      "verdict": "miss",
+      "methodology_version": "0.18.0"
+    },
+    {
+      "pick_id": "2026-11-05:GOOGL",
+      "run_date": "2026-11-05",
+      "ticker": "GOOGL",
+      "stance": "neutral",
+      "conviction": "low",
+      "ref_date": "2026-11-05",
+      "horizon_days": 20,
+      "scored_date": "2026-12-04",
+      "benchmark_symbol": "QQQ",
+      "return_pct": 0.998,
+      "benchmark_return_pct": 1.137,
+      "excess_pct": -0.139,
+      "verdict": "hit",
+      "methodology_version": "0.18.0"
+    },
+    {
+      "pick_id": "2026-11-05:MSFT",
+      "run_date": "2026-11-05",
+      "ticker": "MSFT",
+      "stance": "neutral",
+      "conviction": "low",
+      "ref_date": "2026-11-05",
+      "horizon_days": 20,
+      "scored_date": "2026-12-04",
+      "benchmark_symbol": "QQQ",
+      "return_pct": -15.869,
+      "benchmark_return_pct": 1.137,
+      "excess_pct": -17.006,
+      "verdict": "miss",
+      "methodology_version": "0.18.0"
     }
   ]
 }

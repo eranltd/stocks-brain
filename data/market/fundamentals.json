@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -1397,16 +1397,16 @@
       "name": "SNOWFLAKE INC.",
       "status": "ok",
       "basis": "ttm",
-      "period_end": "2026-07-31",
-      "filed": "2026-09-04",
+      "period_end": "2026-10-31",
+      "filed": "2026-12-04",
       "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-      "revenue_ttm": 5434647000,
-      "revenue_growth_yoy_pct": 32.0,
-      "quarter_revenue_growth_yoy_pct": 35.1,
-      "operating_margin_pct": -22.8,
-      "net_margin_pct": -20.1,
-      "free_cash_flow_ttm": 1195274000,
-      "fcf_margin_pct": 22.0,
+      "revenue_ttm": 5957113000,
+      "revenue_growth_yoy_pct": 35.8,
+      "quarter_revenue_growth_yoy_pct": 43.1,
+      "operating_margin_pct": -19.0,
+      "net_margin_pct": -17.2,
+      "free_cash_flow_ttm": 1247413000,
+      "fcf_margin_pct": 20.9,
       "missing": []
     },
     {

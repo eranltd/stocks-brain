@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -1325,16 +1325,16 @@
       "name": "Dell Technologies Inc.",
       "status": "ok",
       "basis": "ttm",
-      "period_end": "2026-07-31",
-      "filed": "2026-09-08",
+      "period_end": "2026-10-30",
+      "filed": "2026-12-08",
       "revenue_concept": "Revenues",
-      "revenue_ttm": 151197000000,
-      "revenue_growth_yoy_pct": 49.0,
-      "quarter_revenue_growth_yoy_pct": 57.7,
-      "operating_margin_pct": 9.4,
-      "net_margin_pct": 7.5,
-      "free_cash_flow_ttm": 8560000000,
-      "fcf_margin_pct": 5.7,
+      "revenue_ttm": 179129000000,
+      "revenue_growth_yoy_pct": 72.1,
+      "quarter_revenue_growth_yoy_pct": 103.4,
+      "operating_margin_pct": 10.9,
+      "net_margin_pct": 8.7,
+      "free_cash_flow_ttm": 11531000000,
+      "fcf_margin_pct": 6.4,
       "missing": []
     },
     {

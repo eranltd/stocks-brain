@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "sample": false,
   "benchmark": "QQQ",
   "state": "stressed",
   "trend": "down",
   "label": "stressed · downtrend",
   "metrics": {
-    "vol_ann_pct": 42.88,
-    "drawdown_pct": -15.2,
-    "dist_sma_pct": -7.487,
-    "sma_slope_pct": -2.053
+    "vol_ann_pct": 40.95,
+    "drawdown_pct": -14.47,
+    "dist_sma_pct": -6.454,
+    "sma_slope_pct": -2.139
   },
   "params": {
     "vol_days": 20,

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -62,6 +62,18 @@
       "cik": 789019,
       "name": "MICROSOFT CORP",
       "filings": [
+        {
+          "date": "2026-12-09",
+          "form": "8-K",
+          "items": [
+            "5.07"
+          ],
+          "titles": [
+            "Shareholder vote results"
+          ],
+          "kind": "other",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+        },
         {
           "date": "2026-11-05",
           "form": "8-K",
@@ -140,6 +152,28 @@
       "name": "NVIDIA CORP",
       "filings": [
         {
+          "date": "2026-12-09",
+          "form": "10-Q",
+          "items": [],
+          "titles": [
+            "Quarterly report"
+          ],
+          "kind": "report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "date": "2026-12-09",
+          "form": "8-K",
+          "items": [
+            "5.02"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+        },
+        {
           "date": "2026-11-23",
           "form": "8-K",
           "items": [
@@ -208,22 +242,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm"
-        },
-        {
-          "date": "2026-08-17",
-          "form": "8-K",
-          "items": [
-            "1.01",
-            "2.03",
-            "7.01"
-          ],
-          "titles": [
-            "Signed a major agreement",
-            "Took on new debt",
-            "Shared an update with investors"
-          ],
-          "kind": "deal",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm"
         }
       ]
     },
@@ -447,6 +465,20 @@
       "cik": 1730168,
       "name": "Broadcom Inc.",
       "filings": [
+        {
+          "date": "2026-12-09",
+          "form": "8-K",
+          "items": [
+            "2.02",
+            "8.01"
+          ],
+          "titles": [
+            "Quarterly results",
+            "Other company news"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+        },
         {
           "date": "2026-10-27",
           "form": "8-K",
@@ -1123,18 +1155,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/1156375/000119312526386091/d157844d8k.htm"
-        },
-        {
-          "date": "2026-08-11",
-          "form": "8-K",
-          "items": [
-            "7.01"
-          ],
-          "titles": [
-            "Shared an update with investors"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000051/cme-20260811.htm"
         }
       ]
     },
@@ -1454,6 +1474,16 @@
       "name": "NICE Ltd.",
       "filings": [
         {
+          "date": "2026-12-09",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1003935/000117891326005605/zk2636601.htm"
+        },
+        {
           "date": "2026-12-03",
           "form": "6-K",
           "items": [],
@@ -1520,6 +1550,16 @@
       "cik": 1015922,
       "name": "CHECK POINT SOFTWARE TECHNOLOGIES LTD",
       "filings": [
+        {
+          "date": "2026-12-09",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1015922/000117891326005619/zk2636610.htm"
+        },
         {
           "date": "2026-11-02",
           "form": "6-K",
@@ -1958,16 +1998,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1109345/000117891326004385/zk2636060.htm"
-        },
-        {
-          "date": "2026-08-11",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1109345/000117891326004024/zk2635904.htm"
         }
       ]
     },
@@ -2057,6 +2087,16 @@
       "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "filings": [
         {
+          "date": "2026-12-10",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+        },
+        {
           "date": "2026-11-25",
           "form": "6-K",
           "items": [],
@@ -2125,16 +2165,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000728/tsm-monthend6kx20261022.htm"
-        },
-        {
-          "date": "2026-10-15",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/tsm-20261015x6k.htm"
         }
       ]
     },
@@ -2607,18 +2637,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000043/cop-20261105.htm"
-        },
-        {
-          "date": "2026-08-11",
-          "form": "8-K",
-          "items": [
-            "5.02"
-          ],
-          "titles": [
-            "A leadership change (an executive or board member)"
-          ],
-          "kind": "people",
-          "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926094062/tm2622739d1_8k.htm"
         }
       ]
     },
@@ -3539,28 +3557,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/1860160/000119312526415543/fly-20260930.htm"
-        },
-        {
-          "date": "2026-08-11",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1860160/000186016026000023/fly-20260630.htm"
-        },
-        {
-          "date": "2026-08-11",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1860160/000186016026000022/fly-20260811.htm"
         }
       ]
     },
@@ -3960,16 +3956,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526369561/d116376d8k.htm"
-        },
-        {
-          "date": "2026-08-11",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/2040127/000204012726000024/krmn-20260630.htm"
         }
       ]
     },
@@ -4291,18 +4277,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
-        },
-        {
-          "date": "2026-08-11",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000021/smci-20260811.htm"
         }
       ]
     },
@@ -4311,6 +4285,18 @@
       "cik": 1769628,
       "name": "CoreWeave, Inc.",
       "filings": [
+        {
+          "date": "2026-12-09",
+          "form": "8-K",
+          "items": [
+            "8.01"
+          ],
+          "titles": [
+            "Other company news"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm"
+        },
         {
           "date": "2026-11-12",
           "form": "10-Q",
@@ -4372,18 +4358,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm"
-        },
-        {
-          "date": "2026-08-11",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000362/crwv-20260811.htm"
         }
       ]
     },
@@ -4609,6 +4583,18 @@
       "cik": 796343,
       "name": "ADOBE INC.",
       "filings": [
+        {
+          "date": "2026-12-09",
+          "form": "8-K",
+          "items": [
+            "2.02"
+          ],
+          "titles": [
+            "Quarterly results"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
+        },
         {
           "date": "2026-12-01",
           "form": "8-K/A",

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -1046,16 +1046,16 @@
       "name": "Planet Labs PBC",
       "status": "ok",
       "basis": "ttm",
-      "period_end": "2026-07-31",
-      "filed": "2026-09-03",
+      "period_end": "2026-10-31",
+      "filed": "2026-12-10",
       "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-      "revenue_ttm": 378278000,
-      "revenue_growth_yoy_pct": 44.1,
-      "quarter_revenue_growth_yoy_pct": 58.1,
-      "operating_margin_pct": -27.2,
-      "net_margin_pct": -95.1,
-      "free_cash_flow_ttm": 24670000,
-      "fcf_margin_pct": 6.5,
+      "revenue_ttm": 404094000,
+      "revenue_growth_yoy_pct": 43.1,
+      "quarter_revenue_growth_yoy_pct": 31.8,
+      "operating_margin_pct": -26.4,
+      "net_margin_pct": -78.6,
+      "free_cash_flow_ttm": -46359000,
+      "fcf_margin_pct": -11.5,
       "missing": []
     },
     {

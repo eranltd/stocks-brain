@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -522,6 +522,18 @@
       "cik": 909832,
       "name": "COSTCO WHOLESALE CORP /NEW",
       "filings": [
+        {
+          "date": "2026-12-10",
+          "form": "8-K",
+          "items": [
+            "2.02"
+          ],
+          "titles": [
+            "Quarterly results"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm"
+        },
         {
           "date": "2026-11-10",
           "form": "8-K",
@@ -1081,6 +1093,20 @@
       "cik": 75362,
       "name": "PACCAR INC",
       "filings": [
+        {
+          "date": "2026-12-10",
+          "form": "8-K",
+          "items": [
+            "5.02",
+            "7.01"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)",
+            "Shared an update with investors"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/pcar-20261208.htm"
+        },
         {
           "date": "2026-10-28",
           "form": "10-Q",
@@ -1913,6 +1939,16 @@
       "name": "Global-E Online Ltd.",
       "filings": [
         {
+          "date": "2026-12-10",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1835963/000117891326005651/zk2636603.htm"
+        },
+        {
           "date": "2026-11-18",
           "form": "6-K",
           "items": [],
@@ -1931,16 +1967,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1835963/000117891326004687/zk2636180.htm"
-        },
-        {
-          "date": "2026-08-12",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1835963/000117891326004050/zk2635930.htm"
         }
       ]
     },
@@ -2043,6 +2069,20 @@
       "cik": 1296445,
       "name": "ORMAT TECHNOLOGIES, INC.",
       "filings": [
+        {
+          "date": "2026-12-10",
+          "form": "8-K",
+          "items": [
+            "1.01",
+            "8.01"
+          ],
+          "titles": [
+            "Signed a major agreement",
+            "Other company news"
+          ],
+          "kind": "deal",
+          "url": "https://www.sec.gov/Archives/edgar/data/1296445/000121390026128164/ea0315026-8k_ormat.htm"
+        },
         {
           "date": "2026-12-02",
           "form": "8-K",
@@ -3496,6 +3536,30 @@
       "name": "Planet Labs PBC",
       "filings": [
         {
+          "date": "2026-12-10",
+          "form": "10-Q",
+          "items": [],
+          "titles": [
+            "Quarterly report"
+          ],
+          "kind": "report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm"
+        },
+        {
+          "date": "2026-12-10",
+          "form": "8-K",
+          "items": [
+            "2.02",
+            "7.01"
+          ],
+          "titles": [
+            "Quarterly results",
+            "Shared an update with investors"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-20261210.htm"
+        },
+        {
           "date": "2026-09-03",
           "form": "10-Q",
           "items": [],
@@ -3995,18 +4059,6 @@
           ],
           "kind": "report",
           "url": "https://www.sec.gov/Archives/edgar/data/1816017/000119312526347865/spir-20260630.htm"
-        },
-        {
-          "date": "2026-08-12",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1816017/000119312526346835/spir-20260812.htm"
         }
       ]
     },
@@ -4348,16 +4400,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000429/crwv-20260917.htm"
-        },
-        {
-          "date": "2026-08-12",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm"
         }
       ]
     },
@@ -4811,6 +4853,20 @@
       "cik": 1327567,
       "name": "Palo Alto Networks Inc",
       "filings": [
+        {
+          "date": "2026-12-10",
+          "form": "8-K",
+          "items": [
+            "5.02",
+            "5.07"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)",
+            "Shareholder vote results"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/d141289d8k.htm"
+        },
         {
           "date": "2026-11-19",
           "form": "10-Q",

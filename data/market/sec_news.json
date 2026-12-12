@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -3323,32 +3323,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001769/g085951_8k.htm"
-        },
-        {
-          "date": "2026-08-13",
-          "form": "8-K",
-          "items": [
-            "7.01",
-            "8.01"
-          ],
-          "titles": [
-            "Shared an update with investors",
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001463/g085846_8k.htm"
-        },
-        {
-          "date": "2026-08-13",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001454/g085841_8k.htm"
         }
       ]
     },
@@ -3505,28 +3479,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026066926/lunr-20261021.htm"
-        },
-        {
-          "date": "2026-08-13",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/lunr-20260630.htm"
-        },
-        {
-          "date": "2026-08-13",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260813.htm"
         }
       ]
     },
@@ -3782,18 +3734,6 @@
           ],
           "kind": "other",
           "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000143/bksy-20260910.htm"
-        },
-        {
-          "date": "2026-08-13",
-          "form": "8-K",
-          "items": [
-            "3.01"
-          ],
-          "titles": [
-            "A notice about its stock exchange listing"
-          ],
-          "kind": "warning",
-          "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000128/bksy-20260807.htm"
         }
       ]
     },
@@ -4049,16 +3989,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1816017/000162828026072744/spir-20261110.htm"
-        },
-        {
-          "date": "2026-08-13",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1816017/000119312526347865/spir-20260630.htm"
         }
       ]
     },
@@ -4827,24 +4757,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000060/cloud-20261105.htm"
-        },
-        {
-          "date": "2026-08-13",
-          "form": "8-K",
-          "items": [
-            "1.01",
-            "2.03",
-            "3.02",
-            "8.01"
-          ],
-          "titles": [
-            "Signed a major agreement",
-            "Took on new debt",
-            "Sold new shares",
-            "Other company news"
-          ],
-          "kind": "deal",
-          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000095010326012340/dp251721_8k.htm"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-15",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -1286,7 +1286,7 @@
     {
       "symbol": "SMCI",
       "cik": 1375365,
-      "name": "Super Micro Computer, Inc.",
+      "name": "SUPER MICRO COMPUTER, INC.",
       "status": "ok",
       "basis": "ttm",
       "period_end": "2026-09-30",

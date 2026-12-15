@@ -1,5 +1,5 @@
 {
-"as_of":"2026-12-11",
+"as_of":"2026-12-14",
 "sample":false,
 "started":"2026-10-02",
 "note":"Paper only: no money. Holdings are recorded on the first run of each month and never edited.",
@@ -58,9 +58,10 @@
 {"date":"2026-12-08","v":98.767,"core_v":94.117,"bench_v":86.679},
 {"date":"2026-12-09","v":98.072,"core_v":94.167,"bench_v":87.208},
 {"date":"2026-12-10","v":95.758,"core_v":91.406,"bench_v":84.394},
-{"date":"2026-12-11","v":94.03,"core_v":91.639,"bench_v":85.457}
+{"date":"2026-12-11","v":94.03,"core_v":91.639,"bench_v":85.457},
+{"date":"2026-12-14","v":92.101,"core_v":90.618,"bench_v":84.287}
 ],
-"diversification":{"names":5,"core_pct":0,"sectors":4,"avg_pair_corr":0.05,"vol_1y_pct":14.24,"loss_95_20d_pct":-6.6,"diversification_ratio":2.08},
+"diversification":{"names":5,"core_pct":0,"sectors":4,"avg_pair_corr":0.05,"vol_1y_pct":14.4,"loss_95_20d_pct":-6.67,"diversification_ratio":2.07},
 "if_rebalanced_today":[
 "GILD",
 "AAPL",

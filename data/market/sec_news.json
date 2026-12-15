@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-15",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -1137,6 +1137,18 @@
       "name": "CME GROUP INC.",
       "filings": [
         {
+          "date": "2026-12-14",
+          "form": "8-K",
+          "items": [
+            "7.01"
+          ],
+          "titles": [
+            "Shared an update with investors"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000082/cme-20261214.htm"
+        },
+        {
           "date": "2026-10-23",
           "form": "10-Q",
           "items": [],
@@ -1268,6 +1280,20 @@
       "cik": 1539838,
       "name": "Diamondback Energy, Inc.",
       "filings": [
+        {
+          "date": "2026-12-14",
+          "form": "8-K",
+          "items": [
+            "1.01",
+            "2.03"
+          ],
+          "titles": [
+            "Signed a major agreement",
+            "Took on new debt"
+          ],
+          "kind": "deal",
+          "url": "https://www.sec.gov/Archives/edgar/data/1539838/000110465926136631/tm2631775d1_8k.htm"
+        },
         {
           "date": "2026-11-16",
           "form": "8-K",
@@ -1624,6 +1650,16 @@
       "name": "ELBIT SYSTEMS LTD",
       "filings": [
         {
+          "date": "2026-12-14",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005670/zk2636632.htm"
+        },
+        {
           "date": "2026-12-08",
           "form": "6-K",
           "items": [],
@@ -1692,16 +1728,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326004783/zk2636234.htm"
-        },
-        {
-          "date": "2026-09-18",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326004544/zk2636132.htm"
         }
       ]
     },
@@ -2456,6 +2482,20 @@
       "name": "ORACLE CORP",
       "filings": [
         {
+          "date": "2026-12-14",
+          "form": "8-K",
+          "items": [
+            "2.02",
+            "8.01"
+          ],
+          "titles": [
+            "Quarterly results",
+            "Other company news"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+        },
+        {
           "date": "2026-11-20",
           "form": "8-K",
           "items": [
@@ -2740,6 +2780,18 @@
       "cik": 87347,
       "name": "SLB LIMITED/NV",
       "filings": [
+        {
+          "date": "2026-12-15",
+          "form": "8-K",
+          "items": [
+            "5.02"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526496712/d195738d8k.htm"
+        },
         {
           "date": "2026-10-28",
           "form": "10-Q",
@@ -3246,20 +3298,6 @@
           ],
           "kind": "results",
           "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm"
-        },
-        {
-          "date": "2026-08-14",
-          "form": "8-K",
-          "items": [
-            "2.01",
-            "3.02"
-          ],
-          "titles": [
-            "Bought or sold a business or major assets",
-            "Sold new shares"
-          ],
-          "kind": "deal",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
         }
       ]
     },
@@ -3863,18 +3901,6 @@
           ],
           "kind": "deal",
           "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026063717/voyg-20260922.htm"
-        },
-        {
-          "date": "2026-08-14",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026057100/voyg-20260814.htm"
         }
       ]
     },
@@ -4267,6 +4293,22 @@
       "cik": 1769628,
       "name": "CoreWeave, Inc.",
       "filings": [
+        {
+          "date": "2026-12-14",
+          "form": "8-K",
+          "items": [
+            "1.01",
+            "2.03",
+            "7.01"
+          ],
+          "titles": [
+            "Signed a major agreement",
+            "Took on new debt",
+            "Shared an update with investors"
+          ],
+          "kind": "deal",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm"
+        },
         {
           "date": "2026-12-09",
           "form": "8-K",
@@ -4734,6 +4776,22 @@
       "cik": 1477333,
       "name": "Cloudflare, Inc.",
       "filings": [
+        {
+          "date": "2026-12-14",
+          "form": "8-K",
+          "items": [
+            "1.01",
+            "7.01",
+            "8.01"
+          ],
+          "titles": [
+            "Signed a major agreement",
+            "Shared an update with investors",
+            "Other company news"
+          ],
+          "kind": "deal",
+          "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm"
+        },
         {
           "date": "2026-11-05",
           "form": "10-Q",

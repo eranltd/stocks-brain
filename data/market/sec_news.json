@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -466,6 +466,16 @@
       "name": "Broadcom Inc.",
       "filings": [
         {
+          "date": "2026-12-16",
+          "form": "10-K",
+          "items": [],
+          "titles": [
+            "Yearly report"
+          ],
+          "kind": "report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        },
+        {
           "date": "2026-12-09",
           "form": "8-K",
           "items": [
@@ -522,6 +532,16 @@
       "cik": 909832,
       "name": "COSTCO WHOLESALE CORP /NEW",
       "filings": [
+        {
+          "date": "2026-12-16",
+          "form": "10-Q",
+          "items": [],
+          "titles": [
+            "Quarterly report"
+          ],
+          "kind": "report",
+          "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm"
+        },
         {
           "date": "2026-12-10",
           "form": "8-K",
@@ -2165,6 +2185,16 @@
       "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "filings": [
         {
+          "date": "2026-12-16",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm"
+        },
+        {
           "date": "2026-12-10",
           "form": "6-K",
           "items": [],
@@ -2233,16 +2263,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm"
-        },
-        {
-          "date": "2026-10-22",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000728/tsm-monthend6kx20261022.htm"
         }
       ]
     },
@@ -2733,6 +2753,18 @@
       "cik": 821189,
       "name": "EOG RESOURCES INC",
       "filings": [
+        {
+          "date": "2026-12-16",
+          "form": "8-K",
+          "items": [
+            "5.02"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/821189/000119312526499372/d69992d8k.htm"
+        },
         {
           "date": "2026-11-05",
           "form": "10-Q",

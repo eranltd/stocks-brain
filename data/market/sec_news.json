@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -1025,6 +1025,18 @@
       "name": "CINTAS CORP",
       "filings": [
         {
+          "date": "2026-12-17",
+          "form": "8-K",
+          "items": [
+            "2.02"
+          ],
+          "titles": [
+            "Quarterly results"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/ctas-20261217.htm"
+        },
+        {
           "date": "2026-12-03",
           "form": "8-K",
           "items": [
@@ -1682,6 +1694,26 @@
       "name": "ELBIT SYSTEMS LTD",
       "filings": [
         {
+          "date": "2026-12-17",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/zk2636658.htm"
+        },
+        {
+          "date": "2026-12-17",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005752/zk2636654.htm"
+        },
+        {
           "date": "2026-12-14",
           "form": "6-K",
           "items": [],
@@ -1740,26 +1772,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326004869/zk2636272.htm"
-        },
-        {
-          "date": "2026-10-26",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326004828/zk2636259.htm"
-        },
-        {
-          "date": "2026-10-19",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326004783/zk2636234.htm"
         }
       ]
     },
@@ -1856,6 +1868,16 @@
       "name": "ICL Group Ltd.",
       "filings": [
         {
+          "date": "2026-12-17",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326005756/zk2636655.htm"
+        },
+        {
           "date": "2026-12-01",
           "form": "6-K",
           "items": [],
@@ -1924,16 +1946,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326004540/zk2636131.htm"
-        },
-        {
-          "date": "2026-09-01",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/941221/000117891326004375/zk2636061.htm"
         }
       ]
     },
@@ -2185,6 +2197,16 @@
       "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "filings": [
         {
+          "date": "2026-12-17",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+        },
+        {
           "date": "2026-12-16",
           "form": "6-K",
           "items": [],
@@ -2253,16 +2275,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
-        },
-        {
-          "date": "2026-11-10",
-          "form": "6-K",
-          "items": [],
-          "titles": [
-            "Company update (a foreign company's report)"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm"
         }
       ]
     },
@@ -2342,18 +2354,6 @@
           ],
           "kind": "money",
           "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
-        },
-        {
-          "date": "2026-08-19",
-          "form": "8-K",
-          "items": [
-            "5.02"
-          ],
-          "titles": [
-            "A leadership change (an executive or board member)"
-          ],
-          "kind": "people",
-          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000163/amd-20260817.htm"
         }
       ]
     },
@@ -2446,6 +2446,18 @@
       "cik": 723125,
       "name": "MICRON TECHNOLOGY INC",
       "filings": [
+        {
+          "date": "2026-12-17",
+          "form": "8-K",
+          "items": [
+            "2.02"
+          ],
+          "titles": [
+            "Quarterly results"
+          ],
+          "kind": "results",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+        },
         {
           "date": "2026-11-05",
           "form": "8-K",
@@ -3199,6 +3211,18 @@
       "name": "Block, Inc.",
       "filings": [
         {
+          "date": "2026-12-17",
+          "form": "8-K",
+          "items": [
+            "8.01"
+          ],
+          "titles": [
+            "Other company news"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026080049/xyz-20261214.htm"
+        },
+        {
           "date": "2026-12-04",
           "form": "8-K",
           "items": [
@@ -3352,6 +3376,24 @@
       "cik": 1819994,
       "name": "Rocket Lab Corp",
       "filings": [
+        {
+          "date": "2026-12-17",
+          "form": "8-K",
+          "items": [
+            "1.01",
+            "2.01",
+            "2.03",
+            "7.01"
+          ],
+          "titles": [
+            "Signed a major agreement",
+            "Bought or sold a business or major assets",
+            "Took on new debt",
+            "Shared an update with investors"
+          ],
+          "kind": "deal",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm"
+        },
         {
           "date": "2026-12-15",
           "form": "8-K",
@@ -3673,6 +3715,30 @@
       "cik": 1418819,
       "name": "Iridium Communications Inc.",
       "filings": [
+        {
+          "date": "2026-12-17",
+          "form": "8-K",
+          "items": [
+            "5.01",
+            "3.01",
+            "5.02",
+            "2.01",
+            "3.03",
+            "5.03",
+            "8.01"
+          ],
+          "titles": [
+            "A change in who controls the company",
+            "A notice about its stock exchange listing",
+            "A leadership change (an executive or board member)",
+            "Bought or sold a business or major assets",
+            "Changed shareholders' rights",
+            "Changed its bylaws or fiscal year",
+            "Other company news"
+          ],
+          "kind": "warning",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm"
+        },
         {
           "date": "2026-12-15",
           "form": "8-K",

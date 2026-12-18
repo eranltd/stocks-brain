@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -987,7 +987,7 @@
     {
       "symbol": "RKLB",
       "cik": 1819994,
-      "name": "ROCKET LAB CORP",
+      "name": "Rocket Lab Corporation",
       "status": "ok",
       "basis": "ttm",
       "period_end": "2026-09-30",
@@ -1448,7 +1448,7 @@
     {
       "symbol": "PANW",
       "cik": 1327567,
-      "name": "PALO ALTO NETWORKS, INC",
+      "name": "Palo Alto Networks Inc",
       "status": "ok",
       "basis": "ttm",
       "period_end": "2026-10-31",

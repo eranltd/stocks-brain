@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "sample": false,
   "core": "SPY",
   "config_version": "1.0.0",
@@ -23,14 +23,14 @@
       "credit_person": true,
       "scored": true,
       "start_date": "2025-05-16",
-      "weeks_since": 79,
+      "weeks_since": 80,
       "so_far": {
-        "weeks": 79,
-        "end_date": "2026-12-17",
-        "name_pct": 11.0,
-        "core_pct": 23.03,
-        "excess_pct": -9.78,
-        "signed_excess_pct": 9.78,
+        "weeks": 80,
+        "end_date": "2026-12-18",
+        "name_pct": 13.36,
+        "core_pct": 24.84,
+        "excess_pct": -9.2,
+        "signed_excess_pct": 9.2,
         "right": true
       },
       "w13": {
@@ -74,11 +74,11 @@
       "weeks_since": 67,
       "so_far": {
         "weeks": 67,
-        "end_date": "2026-12-17",
-        "name_pct": -36.22,
-        "core_pct": 13.28,
-        "excess_pct": -43.7,
-        "signed_excess_pct": 43.7,
+        "end_date": "2026-12-18",
+        "name_pct": -32.77,
+        "core_pct": 14.95,
+        "excess_pct": -41.51,
+        "signed_excess_pct": 41.51,
         "right": true
       },
       "w13": {
@@ -122,11 +122,11 @@
       "weeks_since": 67,
       "so_far": {
         "weeks": 67,
-        "end_date": "2026-12-17",
-        "name_pct": 12.29,
-        "core_pct": 13.28,
-        "excess_pct": -0.87,
-        "signed_excess_pct": -0.87,
+        "end_date": "2026-12-18",
+        "name_pct": 14.44,
+        "core_pct": 14.95,
+        "excess_pct": -0.45,
+        "signed_excess_pct": -0.45,
         "right": false
       },
       "w13": {
@@ -170,11 +170,11 @@
       "weeks_since": 54,
       "so_far": {
         "weeks": 54,
-        "end_date": "2026-12-17",
-        "name_pct": -1.46,
-        "core_pct": 9.2,
-        "excess_pct": -9.76,
-        "signed_excess_pct": -9.76,
+        "end_date": "2026-12-18",
+        "name_pct": -0.55,
+        "core_pct": 10.8,
+        "excess_pct": -10.25,
+        "signed_excess_pct": -10.25,
         "right": false
       },
       "w13": {
@@ -218,11 +218,11 @@
       "weeks_since": 42,
       "so_far": {
         "weeks": 42,
-        "end_date": "2026-12-17",
-        "name_pct": 9.77,
-        "core_pct": 5.61,
-        "excess_pct": 3.94,
-        "signed_excess_pct": 3.94,
+        "end_date": "2026-12-18",
+        "name_pct": 11.12,
+        "core_pct": 7.16,
+        "excess_pct": 3.7,
+        "signed_excess_pct": 3.7,
         "right": true
       },
       "w13": {
@@ -258,11 +258,11 @@
       "weeks_since": 30,
       "so_far": {
         "weeks": 30,
-        "end_date": "2026-12-17",
-        "name_pct": -6.33,
-        "core_pct": -2.63,
-        "excess_pct": -3.8,
-        "signed_excess_pct": -3.8,
+        "end_date": "2026-12-18",
+        "name_pct": -5.85,
+        "core_pct": -1.2,
+        "excess_pct": -4.71,
+        "signed_excess_pct": -4.71,
         "right": false
       },
       "w13": {
@@ -298,11 +298,11 @@
       "weeks_since": 29,
       "so_far": {
         "weeks": 29,
-        "end_date": "2026-12-17",
-        "name_pct": -2.05,
-        "core_pct": -2.15,
-        "excess_pct": 0.1,
-        "signed_excess_pct": -0.1,
+        "end_date": "2026-12-18",
+        "name_pct": -0.18,
+        "core_pct": -0.71,
+        "excess_pct": 0.53,
+        "signed_excess_pct": -0.53,
         "right": false
       },
       "w13": {
@@ -338,11 +338,11 @@
       "weeks_since": 29,
       "so_far": {
         "weeks": 29,
-        "end_date": "2026-12-17",
-        "name_pct": 4.32,
-        "core_pct": -2.15,
-        "excess_pct": 6.62,
-        "signed_excess_pct": 6.62,
+        "end_date": "2026-12-18",
+        "name_pct": 7.4,
+        "core_pct": -0.71,
+        "excess_pct": 8.17,
+        "signed_excess_pct": 8.17,
         "right": true
       },
       "w13": {
@@ -379,7 +379,7 @@
       "right_26w_pct": 0.0,
       "median_signed_excess_26w": -2.31,
       "right_so_far_pct": 100.0,
-      "median_signed_excess_so_far": 9.78,
+      "median_signed_excess_so_far": 9.2,
       "enough": false
     },
     {
@@ -394,7 +394,7 @@
       "right_26w_pct": 33.3,
       "median_signed_excess_26w": -16.7,
       "right_so_far_pct": 66.7,
-      "median_signed_excess_so_far": 3.94,
+      "median_signed_excess_so_far": 3.7,
       "enough": false
     },
     {
@@ -409,7 +409,7 @@
       "right_26w_pct": 0.0,
       "median_signed_excess_26w": -17.07,
       "right_so_far_pct": 0.0,
-      "median_signed_excess_so_far": -3.8,
+      "median_signed_excess_so_far": -4.71,
       "enough": false
     }
   ],
@@ -425,7 +425,7 @@
       "right_26w_pct": 0.0,
       "median_signed_excess_26w": -17.07,
       "right_so_far_pct": 0.0,
-      "median_signed_excess_so_far": -3.8,
+      "median_signed_excess_so_far": -4.71,
       "enough": false
     },
     {
@@ -437,7 +437,7 @@
       "right_26w_pct": 100.0,
       "median_signed_excess_26w": 18.33,
       "right_so_far_pct": 33.3,
-      "median_signed_excess_so_far": -0.1,
+      "median_signed_excess_so_far": -0.53,
       "enough": false
     },
     {
@@ -451,7 +451,7 @@
       "right_26w_pct": 0.0,
       "median_signed_excess_26w": -2.31,
       "right_so_far_pct": 100.0,
-      "median_signed_excess_so_far": 9.78,
+      "median_signed_excess_so_far": 9.2,
       "enough": false
     },
     {
@@ -465,7 +465,7 @@
       "right_26w_pct": 33.3,
       "median_signed_excess_26w": -16.7,
       "right_so_far_pct": 66.7,
-      "median_signed_excess_so_far": 3.94,
+      "median_signed_excess_so_far": 3.7,
       "enough": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -1004,18 +1004,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000175/xel-20261009.htm"
-        },
-        {
-          "date": "2026-08-20",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000160/xel-20260819.htm"
         }
       ]
     },
@@ -2447,6 +2435,16 @@
       "name": "MICRON TECHNOLOGY INC",
       "filings": [
         {
+          "date": "2026-12-18",
+          "form": "10-Q",
+          "items": [],
+          "titles": [
+            "Quarterly report"
+          ],
+          "kind": "report",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+        },
+        {
           "date": "2026-12-17",
           "form": "8-K",
           "items": [
@@ -3466,6 +3464,18 @@
       "name": "AST SpaceMobile, Inc.",
       "filings": [
         {
+          "date": "2026-12-18",
+          "form": "8-K",
+          "items": [
+            "5.02"
+          ],
+          "titles": [
+            "A leadership change (an executive or board member)"
+          ],
+          "kind": "people",
+          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226057290/form8-k.htm"
+        },
+        {
           "date": "2026-11-18",
           "form": "8-K",
           "items": [
@@ -3548,18 +3558,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226047766/form8-k.htm"
-        },
-        {
-          "date": "2026-09-28",
-          "form": "8-K",
-          "items": [
-            "5.02"
-          ],
-          "titles": [
-            "A leadership change (an executive or board member)"
-          ],
-          "kind": "people",
-          "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226044647/form8-k.htm"
         }
       ]
     },

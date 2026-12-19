@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -690,19 +690,19 @@
     {
       "symbol": "MU",
       "cik": 723125,
-      "name": "Micron Technology, Inc.",
+      "name": "MICRON TECHNOLOGY INC",
       "status": "ok",
       "basis": "ttm",
-      "period_end": "2026-09-03",
-      "filed": "2026-10-09",
+      "period_end": "2026-12-03",
+      "filed": "2026-12-18",
       "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-      "revenue_ttm": 133188000000,
-      "revenue_growth_yoy_pct": 256.3,
-      "quarter_revenue_growth_yoy_pct": 379.3,
-      "operating_margin_pct": 74.6,
-      "net_margin_pct": 63.8,
-      "free_cash_flow_ttm": 58963000000,
-      "fcf_margin_pct": 44.3,
+      "revenue_ttm": 183158000000,
+      "revenue_growth_yoy_pct": 332.9,
+      "quarter_revenue_growth_yoy_pct": 366.3,
+      "operating_margin_pct": 79.7,
+      "net_margin_pct": 69.3,
+      "free_cash_flow_ttm": 90979000000,
+      "fcf_margin_pct": 49.7,
       "missing": []
     },
     {

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-25",
   "sample": false,
   "primary": "tiingo",
   "second": "polygon",
@@ -25,8 +25,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.5046,
-        0.504
+        0.503,
+        0.5022
       ]
     },
     {
@@ -37,8 +37,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.5131,
-        0.5142
+        0.5097,
+        0.5105
       ]
     },
     {
@@ -49,8 +49,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.7643,
-        0.7642
+        0.7686,
+        0.7687
       ]
     },
     {
@@ -61,8 +61,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.6378,
-        0.6382
+        0.6327,
+        0.6329
       ]
     },
     {
@@ -73,8 +73,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.5923,
-        0.5929
+        0.5872,
+        0.5875
       ]
     },
     {
@@ -85,8 +85,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.5766,
-        0.5759
+        0.573,
+        0.5723
       ]
     },
     {
@@ -97,8 +97,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.7313,
-        0.7313
+        0.7281,
+        0.7282
       ]
     },
     {
@@ -109,8 +109,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 1,
       "bench_corr": [
-        0.0956,
-        0.1022
+        0.089,
+        0.0958
       ]
     },
     {
@@ -121,8 +121,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 8,
       "bench_corr": [
-        0.1683,
-        0.1697
+        0.1641,
+        0.1657
       ]
     },
     {
@@ -133,8 +133,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.4393,
-        0.4391
+        0.4348,
+        0.4342
       ]
     },
     {
@@ -145,8 +145,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 8,
       "bench_corr": [
-        0.1255,
-        0.1241
+        0.1154,
+        0.1142
       ]
     },
     {
@@ -157,8 +157,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 8,
       "bench_corr": [
-        -0.1156,
-        -0.1086
+        -0.1199,
+        -0.1126
       ]
     },
     {
@@ -169,8 +169,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.1225,
-        0.1223
+        0.1157,
+        0.1158
       ]
     },
     {
@@ -181,20 +181,20 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 8,
       "bench_corr": [
-        -0.022,
-        -0.0266
+        -0.0266,
+        -0.0311
       ]
     },
     {
       "symbol": "XEL",
       "days": 501,
       "verdict": "agree",
-      "return_corr": 0.9967,
+      "return_corr": 0.9969,
       "median_diff_bp": 0.0,
-      "big_diff_days": 9,
+      "big_diff_days": 8,
       "bench_corr": [
-        0.044,
-        0.0411
+        0.0344,
+        0.0303
       ]
     },
     {
@@ -205,44 +205,44 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.1748,
-        0.1748
+        0.171,
+        0.1712
       ]
     },
     {
       "symbol": "PCAR",
       "days": 501,
       "verdict": "agree",
-      "return_corr": 0.9968,
+      "return_corr": 0.9983,
       "median_diff_bp": 0.0,
       "big_diff_days": 2,
       "bench_corr": [
-        0.4272,
-        0.4235
+        0.4218,
+        0.4187
       ]
     },
     {
       "symbol": "CME",
       "days": 501,
       "verdict": "agree",
-      "return_corr": 0.9934,
+      "return_corr": 0.9935,
       "median_diff_bp": 0.0,
       "big_diff_days": 3,
       "bench_corr": [
-        -0.2143,
-        -0.2081
+        -0.2122,
+        -0.206
       ]
     },
     {
       "symbol": "TMUS",
       "days": 501,
       "verdict": "agree",
-      "return_corr": 0.9994,
+      "return_corr": 0.9995,
       "median_diff_bp": 0.0,
-      "big_diff_days": 4,
+      "big_diff_days": 3,
       "bench_corr": [
-        -0.0563,
-        -0.0563
+        -0.0518,
+        -0.0519
       ]
     },
     {
@@ -253,8 +253,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 8,
       "bench_corr": [
-        0.2069,
-        0.2089
+        0.2014,
+        0.2034
       ]
     },
     {
@@ -265,8 +265,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.2791,
-        0.2797
+        0.2727,
+        0.2729
       ]
     },
     {
@@ -289,20 +289,20 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.9512,
-        0.9503
+        0.9504,
+        0.9492
       ]
     },
     {
       "symbol": "SGOV",
       "days": 501,
       "verdict": "differ",
-      "return_corr": 0.0275,
+      "return_corr": 0.0151,
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        -0.0867,
-        0.0116
+        -0.0766,
+        -0.0216
       ]
     },
     {
@@ -313,8 +313,8 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.9436,
-        0.9433
+        0.9434,
+        0.9432
       ]
     },
     {
@@ -325,32 +325,32 @@
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        0.7281,
-        0.7259
+        0.7248,
+        0.7229
       ]
     },
     {
       "symbol": "IEF",
       "days": 501,
       "verdict": "differ",
-      "return_corr": 0.9814,
+      "return_corr": 0.9807,
       "median_diff_bp": 0.0,
       "big_diff_days": 0,
       "bench_corr": [
-        -0.048,
-        -0.0422
+        -0.06,
+        -0.0604
       ]
     },
     {
       "symbol": "HYG",
       "days": 501,
       "verdict": "differ",
-      "return_corr": 0.9485,
+      "return_corr": 0.9451,
       "median_diff_bp": 0.0,
       "big_diff_days": 9,
       "bench_corr": [
-        0.7105,
-        0.6672
+        0.7089,
+        0.6611
       ]
     }
   ],

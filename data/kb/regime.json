@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "sample": false,
   "benchmark": "QQQ",
   "state": "normal",
   "trend": "sideways",
   "label": "normal · sideways",
   "metrics": {
-    "vol_ann_pct": 29.2,
+    "vol_ann_pct": 27.93,
     "drawdown_pct": -10.22,
-    "dist_sma_pct": 1.351,
-    "sma_slope_pct": -2.576
+    "dist_sma_pct": 1.489,
+    "sma_slope_pct": -2.422
   },
   "params": {
     "vol_days": 20,

@@ -1,5 +1,5 @@
 {
-"as_of":"2026-12-24",
+"as_of":"2026-12-25",
 "sample":false,
 "started":"2026-10-02",
 "note":"Paper only: no money. Holdings are recorded on the first run of each month and never edited.",
@@ -67,14 +67,15 @@
 {"date":"2026-12-21","v":94.399,"core_v":95.347,"bench_v":90.607},
 {"date":"2026-12-22","v":95.691,"core_v":94.985,"bench_v":89.431},
 {"date":"2026-12-23","v":95.699,"core_v":95.733,"bench_v":90.509},
-{"date":"2026-12-24","v":96.652,"core_v":96.488,"bench_v":90.988}
+{"date":"2026-12-24","v":96.652,"core_v":96.488,"bench_v":90.988},
+{"date":"2026-12-25","v":96.652,"core_v":96.488,"bench_v":90.988}
 ],
 "diversification":{"names":5,"core_pct":0,"sectors":4,"avg_pair_corr":0.06,"vol_1y_pct":14.66,"loss_95_20d_pct":-6.79,"diversification_ratio":2.03},
 "if_rebalanced_today":[
 "AAPL",
 "GILD",
-"FANG",
 "MSFT",
+"FANG",
 "MNST"
 ]
 }

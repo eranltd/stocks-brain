@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "sample": false,
   "core": "SPY",
   "config_version": "1.0.0",
@@ -23,10 +23,10 @@
       "credit_person": true,
       "scored": true,
       "start_date": "2025-05-16",
-      "weeks_since": 80,
+      "weeks_since": 81,
       "so_far": {
-        "weeks": 80,
-        "end_date": "2026-12-24",
+        "weeks": 81,
+        "end_date": "2026-12-25",
         "name_pct": 15.44,
         "core_pct": 27.05,
         "excess_pct": -9.13,
@@ -74,7 +74,7 @@
       "weeks_since": 68,
       "so_far": {
         "weeks": 68,
-        "end_date": "2026-12-24",
+        "end_date": "2026-12-25",
         "name_pct": -29.95,
         "core_pct": 16.98,
         "excess_pct": -40.12,
@@ -122,7 +122,7 @@
       "weeks_since": 68,
       "so_far": {
         "weeks": 68,
-        "end_date": "2026-12-24",
+        "end_date": "2026-12-25",
         "name_pct": 18.69,
         "core_pct": 16.98,
         "excess_pct": 1.46,
@@ -170,7 +170,7 @@
       "weeks_since": 55,
       "so_far": {
         "weeks": 55,
-        "end_date": "2026-12-24",
+        "end_date": "2026-12-25",
         "name_pct": 3.12,
         "core_pct": 12.76,
         "excess_pct": -8.55,
@@ -218,7 +218,7 @@
       "weeks_since": 43,
       "so_far": {
         "weeks": 43,
-        "end_date": "2026-12-24",
+        "end_date": "2026-12-25",
         "name_pct": 14.93,
         "core_pct": 9.05,
         "excess_pct": 5.39,
@@ -258,7 +258,7 @@
       "weeks_since": 31,
       "so_far": {
         "weeks": 31,
-        "end_date": "2026-12-24",
+        "end_date": "2026-12-25",
         "name_pct": -3.91,
         "core_pct": 0.54,
         "excess_pct": -4.43,
@@ -298,7 +298,7 @@
       "weeks_since": 30,
       "so_far": {
         "weeks": 30,
-        "end_date": "2026-12-24",
+        "end_date": "2026-12-25",
         "name_pct": 3.53,
         "core_pct": 1.04,
         "excess_pct": 2.46,
@@ -338,7 +338,7 @@
       "weeks_since": 30,
       "so_far": {
         "weeks": 30,
-        "end_date": "2026-12-24",
+        "end_date": "2026-12-25",
         "name_pct": 10.84,
         "core_pct": 1.04,
         "excess_pct": 9.7,

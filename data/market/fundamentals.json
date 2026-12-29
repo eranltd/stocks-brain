@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-29",
   "sample": false,
   "source": "SEC XBRL company facts: trailing twelve months, or the latest year for yearly filers",
   "companies": [
@@ -1078,21 +1078,12 @@
     },
     {
       "symbol": "IRDM",
-      "cik": 1418819,
-      "name": "Iridium Communications Inc.",
-      "status": "ok",
-      "basis": "ttm",
-      "period_end": "2026-09-30",
-      "filed": "2026-10-20",
-      "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-      "revenue_ttm": 902967000,
-      "revenue_growth_yoy_pct": 3.6,
-      "quarter_revenue_growth_yoy_pct": 8.3,
-      "operating_margin_pct": 19.0,
-      "net_margin_pct": 18.1,
-      "free_cash_flow_ttm": 277574000,
-      "fcf_margin_pct": 30.7,
-      "missing": []
+      "cik": 1,
+      "name": "IRDM",
+      "status": "no_data",
+      "missing": [
+        "revenue"
+      ]
     },
     {
       "symbol": "RDW",

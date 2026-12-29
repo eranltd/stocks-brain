@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-29",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -1947,6 +1947,16 @@
       "name": "Wix.com Ltd.",
       "filings": [
         {
+          "date": "2026-12-28",
+          "form": "6-K",
+          "items": [],
+          "titles": [
+            "Company update (a foreign company's report)"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1576789/000162828026081225/a6-k2026agmresults.htm"
+        },
+        {
           "date": "2026-11-18",
           "form": "6-K",
           "items": [],
@@ -2661,18 +2671,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/2115436/000119312526402986/d15072d8k.htm"
-        },
-        {
-          "date": "2026-08-28",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/2115436/000119312526373026/d82162d8k.htm"
         }
       ]
     },
@@ -3201,6 +3199,18 @@
       "name": "Block, Inc.",
       "filings": [
         {
+          "date": "2026-12-28",
+          "form": "8-K",
+          "items": [
+            "8.01"
+          ],
+          "titles": [
+            "Other company news"
+          ],
+          "kind": "update",
+          "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026081268/xyz-20261228.htm"
+        },
+        {
           "date": "2026-12-17",
           "form": "8-K",
           "items": [
@@ -3715,121 +3725,6 @@
       ]
     },
     {
-      "symbol": "IRDM",
-      "cik": 1418819,
-      "name": "Iridium Communications Inc.",
-      "filings": [
-        {
-          "date": "2026-12-17",
-          "form": "8-K",
-          "items": [
-            "5.01",
-            "3.01",
-            "5.02",
-            "2.01",
-            "3.03",
-            "5.03",
-            "8.01"
-          ],
-          "titles": [
-            "A change in who controls the company",
-            "A notice about its stock exchange listing",
-            "A leadership change (an executive or board member)",
-            "Bought or sold a business or major assets",
-            "Changed shareholders' rights",
-            "Changed its bylaws or fiscal year",
-            "Other company news"
-          ],
-          "kind": "warning",
-          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm"
-        },
-        {
-          "date": "2026-12-15",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/dp258595_8k.htm"
-        },
-        {
-          "date": "2026-12-03",
-          "form": "8-K",
-          "items": [
-            "7.01"
-          ],
-          "titles": [
-            "Shared an update with investors"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000055/irdm-20261203.htm"
-        },
-        {
-          "date": "2026-10-20",
-          "form": "10-Q",
-          "items": [],
-          "titles": [
-            "Quarterly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm"
-        },
-        {
-          "date": "2026-10-20",
-          "form": "8-K",
-          "items": [
-            "2.02"
-          ],
-          "titles": [
-            "Quarterly results"
-          ],
-          "kind": "results",
-          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000053/irdm-20261020.htm"
-        },
-        {
-          "date": "2026-09-24",
-          "form": "8-K",
-          "items": [
-            "5.07",
-            "8.01"
-          ],
-          "titles": [
-            "Shareholder vote results",
-            "Other company news"
-          ],
-          "kind": "other",
-          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326014464/dp253851_8k.htm"
-        },
-        {
-          "date": "2026-09-18",
-          "form": "8-K",
-          "items": [
-            "8.01"
-          ],
-          "titles": [
-            "Other company news"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326014197/dp253526_8k.htm"
-        },
-        {
-          "date": "2026-09-15",
-          "form": "8-K",
-          "items": [
-            "1.01"
-          ],
-          "titles": [
-            "Signed a major agreement"
-          ],
-          "kind": "deal",
-          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326013945/dp253331_8k.htm"
-        }
-      ]
-    },
-    {
       "symbol": "RDW",
       "cik": 1819810,
       "name": "Redwire Corp",
@@ -4110,24 +4005,6 @@
           ],
           "kind": "update",
           "url": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526392480/d98785d8k.htm"
-        },
-        {
-          "date": "2026-08-28",
-          "form": "8-K",
-          "items": [
-            "1.01",
-            "2.03",
-            "7.01",
-            "8.01"
-          ],
-          "titles": [
-            "Signed a major agreement",
-            "Took on new debt",
-            "Shared an update with investors",
-            "Other company news"
-          ],
-          "kind": "deal",
-          "url": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526374378/d10296d8k.htm"
         }
       ]
     },
@@ -5195,6 +5072,7 @@
     "TSYY",
     "TQQQ",
     "XOP",
-    "IEZ"
+    "IEZ",
+    "IRDM"
   ]
 }

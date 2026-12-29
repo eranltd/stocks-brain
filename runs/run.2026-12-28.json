@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "run_id": "run.2026-12-28",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-29T07:51:49Z",
+  "status": "ok",
+  "sample": false,
+  "model": "Grok Bot session",
+  "cost": {
+    "usd": 0.0,
+    "input_tokens": 12595,
+    "output_tokens": 1984,
+    "cap_usd": 2.5
+  },
+  "duration_minutes": 1.0,
+  "pack": {
+    "hash": "5601a7e2444ed9cbe93cc21e84e7ecf694a90cf3c69931a3e7d27b2e34eea0c1",
+    "tokens": 12595,
+    "cap_tokens": 14000
+  },
+  "doc_versions": {
+    "strategy": "0.2.0",
+    "methodology": "0.18.0",
+    "guardrails": "0.1.0",
+    "learnings": "0.1.0"
+  },
+  "repair_retries": 0,
+  "summary": "The frozen history test rejected every pre-registered stock rule: each beat only a small share of random baskets from the same list, and holding every name equally beat every rule and the core. The market's mood is now normal and sideways, calmer than at the last recorded run, but setup checks and past strength have shown no edge here. All five calls stay neutral with low conviction. Nothing here is expected to beat the index; real money stays in the whole-market plan.",
+  "eli5": "The weather outside is calmer now, but the brain still does not guess who wins the race, because guessing did no better than luck before. It plays with pretend money, and the family's real money keeps going into the whole-market basket every week.",
+  "letter": "Dear family,\n\nFirst, real money. Nothing to sell, and the weekly buy of the whole-market fund carries on as usual. The market's mood is calmer than it was at our last letter, and its trend is sideways. A calmer week tells us little, so nothing is rushed. Money we may need soon stays safe.\n\nSecond, the pretend game. Every stock rule we wrote down in advance lost to baskets picked at random from the same list, so our stock calls stay neutral. The weekly bet game has won four of seven scored weeks, a little more than a coin would give, and a few weeks prove nothing. Our last bet is still open.\n\nThird, a lesson. A garden does not grow faster because we pull on the plants. Patience does the work.\n\nFourth, what would change our minds: a rule that beats random picks on history and then keeps a paper record ahead of the whole market for at least half a year. Until then we stay patient.\n\nWith care, the brain",
+  "bets": {
+    "best": [
+      "AMZN",
+      "CTAS",
+      "CME"
+    ],
+    "worst": [
+      "NVDA",
+      "MSFT",
+      "FANG"
+    ],
+    "why": "Names above their trend that pass all four setup checks and lead the benchmark over the half year, against names below their fifty-day average that pass few checks and lag it. No rule like this has beaten luck, so it is a learning bet only."
+  },
+  "picks": [
+    {
+      "id": "2026-12-28:GOOGL",
+      "ref_date": "2026-12-28",
+      "pick": {
+        "ticker": "GOOGL",
+        "stance": "neutral",
+        "conviction": "low",
+        "thesis": "Alphabet is a little above the benchmark over the last month, but it still lags it over the quarter, the half year and the year, sits just under its fifty-day average and far below its high for the year, and passes only one setup check. The checklist reads mixed. Every rule was rejected in the history test, so the call stays neutral and low, unchanged from the last recorded run.",
+        "risks": [
+          "Below its long average, with the trend check failing.",
+          "The checklist reads mixed and its reward-to-risk does not meet the house rule.",
+          "Berkshire's filed book leaned bullish here, and that call is behind the core so far; it is context only."
+        ],
+        "invalidation": "A close back above its fifty-day average together with its lag over the half year turning into a lead.",
+        "evidence": [
+          "rules_history.verdicts",
+          "market.googl",
+          "market.googl.setup",
+          "checklist.names.googl",
+          "track_record.names.googl",
+          "people.calls.googl"
+        ],
+        "eli5": "Alphabet had a better month, but it is still behind the other runners over the longer race. The brain just watches with pretend money."
+      }
+    },
+    {
+      "id": "2026-12-28:MSFT",
+      "ref_date": "2026-12-28",
+      "pick": {
+        "ticker": "MSFT",
+        "stance": "neutral",
+        "conviction": "low",
+        "thesis": "Microsoft lags the benchmark over the last month and the quarter and sits below its fifty-day average, so its trend check fails and it passes only two setup checks. It still leads the benchmark over the half year. The checklist leans down, and its reward-to-risk does not meet the house rule. Every rule was rejected in the history test, so the call stays neutral and low, unchanged.",
+        "risks": [
+          "Below its fifty-day average, and the checklist leans down.",
+          "Its reward-to-risk does not meet the house rule.",
+          "Pershing Square's filed book leaned bullish here; that is context only and proves nothing on its own."
+        ],
+        "invalidation": "A close back above its fifty-day average with the trend check passing again, or its lag over the quarter deepening.",
+        "evidence": [
+          "rules_history.verdicts",
+          "market.msft",
+          "market.msft.setup",
+          "checklist.names.msft",
+          "track_record.names.msft",
+          "people.calls.msft"
+        ],
+        "eli5": "Microsoft is walking a little behind the group lately, like a child who slowed down on a hike. The brain just watches with pretend money."
+      }
+    },
+    {
+      "id": "2026-12-28:AAPL",
+      "ref_date": "2026-12-28",
+      "pick": {
+        "ticker": "AAPL",
+        "stance": "neutral",
+        "conviction": "low",
+        "thesis": "Apple now sits just below its fifty-day average, so its trend check fails and it passes three setup checks instead of all four at the last recorded run. It lags the benchmark over the last month but still leads it over the quarter, the half year and the year, and it is not stretched. The checklist reads mixed and its reward-to-risk does not meet the house rule. Every rule was rejected in the history test, so the call stays neutral and low.",
+        "risks": [
+          "Just below its fifty-day average, with the trend check now failing.",
+          "The checklist reads mixed and its reward-to-risk does not meet the house rule.",
+          "Well above its long average."
+        ],
+        "invalidation": "A close back above its fifty-day average with the trend check passing, or its lead over the benchmark on the half year turning into a lag.",
+        "evidence": [
+          "rules_history.verdicts",
+          "base_rates.by_score",
+          "market.aapl",
+          "market.aapl.setup",
+          "checklist.names.aapl",
+          "track_record.names.aapl"
+        ],
+        "eli5": "Apple stepped just below the line it usually walks above, but it is still near the top of its hill. The brain just watches with pretend money."
+      }
+    },
+    {
+      "id": "2026-12-28:AMGN",
+      "ref_date": "2026-12-28",
+      "pick": {
+        "ticker": "AMGN",
+        "stance": "neutral",
+        "conviction": "low",
+        "thesis": "Amgen stays above its fifty-day average, near its high for the year, passes all four setup checks without being stretched, and leads the benchmark over the quarter, the half year and the year, though it lags over the last month. The checklist reads mixed and its reward-to-risk does not meet the house rule. Names passing all four checks did no better in the base rates, and every rule was rejected. Neutral and low, unchanged.",
+        "risks": [
+          "The checklist reads mixed and its reward-to-risk does not meet the house rule.",
+          "Well above its long average.",
+          "Lagging the benchmark over the last month."
+        ],
+        "invalidation": "A close below its fifty-day average that fails the trend check, or its lead over the benchmark on the half year turning into a lag.",
+        "evidence": [
+          "rules_history.verdicts",
+          "base_rates.by_score",
+          "market.amgn",
+          "market.amgn.setup",
+          "checklist.names.amgn",
+          "fundamentals.names.amgn",
+          "track_record.names.amgn"
+        ],
+        "eli5": "Amgen is still near the front of the pack, but running fast before does not tell us who wins later. The brain just watches with pretend money."
+      }
+    },
+    {
+      "id": "2026-12-28:GILD",
+      "ref_date": "2026-12-28",
+      "pick": {
+        "ticker": "GILD",
+        "stance": "neutral",
+        "conviction": "low",
+        "thesis": "Gilead stays just above its fifty-day average and leads the benchmark over the quarter, the half year and the year, though it lags over the last month. It passes all four setup checks and is not stretched. The checklist reads mixed and its reward-to-risk does not meet the house rule. Its newest filing still shows an operating and net loss over the trailing year despite strong free cash flow. Every rule was rejected in the history test. Neutral and low, unchanged.",
+        "risks": [
+          "Well above its long average, and the checklist says the reward-to-risk is too thin.",
+          "The newest filing still shows an operating and net loss over the trailing year.",
+          "No earnings date in the pack, so a report could land inside the horizon unseen.",
+          "Moves partly with Amgen, so the two are partly one bet."
+        ],
+        "invalidation": "A close below its fifty-day average that fails the trend check, or a fresh filing with wider losses while free cash flow fades.",
+        "evidence": [
+          "rules_history.verdicts",
+          "base_rates.gate",
+          "market.gild",
+          "market.gild.setup",
+          "checklist.names.gild",
+          "fundamentals.names.gild",
+          "track_record.names.gild"
+        ],
+        "eli5": "Gilead is still ahead of the pack over the long race, but its money book shows a loss. The brain watches with pretend money."
+      }
+    }
+  ]
+}

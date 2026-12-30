@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "sample": false,
   "source": "SEC EDGAR filings index (company submissions)",
   "window_days": 120,
@@ -293,6 +293,18 @@
       "cik": 1652044,
       "name": "Alphabet Inc.",
       "filings": [
+        {
+          "date": "2026-12-29",
+          "form": "8-K",
+          "items": [
+            "1.05"
+          ],
+          "titles": [
+            "A cybersecurity incident"
+          ],
+          "kind": "warning",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+        },
         {
           "date": "2026-11-24",
           "form": "8-K",
@@ -2877,18 +2889,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526415617/d184262d8k.htm"
-        },
-        {
-          "date": "2026-08-31",
-          "form": "8-K",
-          "items": [
-            "7.01"
-          ],
-          "titles": [
-            "Shared an update with investors"
-          ],
-          "kind": "update",
-          "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526375358/d106278d8k.htm"
         }
       ]
     },
@@ -4304,16 +4304,6 @@
           ],
           "kind": "people",
           "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000023/smci-20261007.htm"
-        },
-        {
-          "date": "2026-08-31",
-          "form": "10-K",
-          "items": [],
-          "titles": [
-            "Yearly report"
-          ],
-          "kind": "report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm"
         }
       ]
     },

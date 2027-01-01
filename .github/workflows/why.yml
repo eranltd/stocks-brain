@@ -49,6 +49,9 @@ jobs:
           printf '%s' "$NOTES" > .cache/why_notes.json
           python3 scripts/record_why.py .cache/why_notes.json
 
+      - name: Trim the routine run log (before lint)
+        run: python3 scripts/ops_log.py --trim-only
+
       - name: Lint (fails closed)
         id: lint
         run: python3 scripts/lint.py

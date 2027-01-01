@@ -4,7 +4,7 @@ name: live
 # name's move today, the index funds, a VIX-tracking fear gauge and the latest market and company news, from Finnhub's
 # free plan (scripts/live.py). Moves only, never a price. Published to the data branch like every other run, then the
 # site is redeployed so the app shows it within minutes. Without the FINNHUB_API_KEY secret the script does nothing.
-# No ops log entry per hour (eight a day would push the daily routines out of its 500-run window).
+# No ops log entry per hour (eight a day would push the daily routines out of its recent-run window).
 on:
   schedule:
     - cron: "7 13-21 * * 1-5"   # live_pulse: 13:07 to 21:07 UTC covers 9:30 to 16:00 New York in summer and winter
@@ -37,6 +37,9 @@ jobs:
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
         run: python3 scripts/live.py
+
+      - name: Trim the routine run log (before lint)
+        run: python3 scripts/ops_log.py --trim-only
 
       - name: Lint (fails closed)
         id: lint

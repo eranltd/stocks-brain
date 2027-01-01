@@ -83,7 +83,7 @@ Admin (the rule book with versions and GitHub edit links, connectors, decision l
 
 **Nothing lives only in a chat session.** Decisions and open items are in `docs/decisions.md`. Every KB batch is in
 `data/kb/batches/` (lint fails if one is not ingested). Every routine run, failures included, is appended to
-`data/ops/routine_runs.json`.
+`data/ops/routine_runs.json`. The log keeps the newest 100 runs and any older run that holds a routine's latest outcome, up to 300 KB. Older runs remain in the data branch's git history.
 It has no third-party runtime scripts or fonts: everything is bundled and served from the Pages origin. It honours
 `prefers-reduced-motion` and works at 393px.
 

@@ -208,6 +208,9 @@ jobs:
         continue-on-error: true
         run: python3 scripts/routines_code.py themes
 
+      - name: Trim the routine run log (before lint)
+        run: python3 scripts/ops_log.py --trim-only
+
       # The Nasdaq run never writes data/markets/, so a problem there is a warning in it and cannot discard the day's
       # main data; the markets run lints everything strictly. No run here writes the why notes (data/market/why.json),
       # so --soft-why keeps a stale note from ever discarding prices; why.yml lints them strictly.

@@ -29,6 +29,9 @@ jobs:
           node-version: "22"
           cache: npm
           cache-dependency-path: site/package-lock.json
+      - name: Trim the routine run log (before lint)
+        run: python3 scripts/ops_log.py --trim-only
+
       - name: Lint and export data (fails closed)
         run: python3 scripts/build_site.py
       - name: Build site
